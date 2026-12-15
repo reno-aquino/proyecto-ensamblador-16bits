@@ -1,6 +1,6 @@
 # Proyecto Ensamblador 16-bits
 
-**Estudiante:** Reno Aquino
+**Estudiante:** Rene Aquino Huanca
 **Docente:** Ing. Yolanda Escobar Mancilla
 **Materia:** Sistemas Operativos / Arquitectura de Computadoras
 
