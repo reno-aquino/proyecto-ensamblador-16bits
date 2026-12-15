@@ -24,3 +24,5 @@ Proyecto en Ensamblador x86 16-bits con DOSBox, MASM y VS Code.
 masm nombre.asm
 link nombre.obj
 nombre.exe
+
+https://youtu.be/Kpde_K384AI
